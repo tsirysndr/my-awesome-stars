@@ -564,6 +564,7 @@
 ## ai-agents 
 
 - [baseguard/hangar](https://github.com/baseguard/hangar) - Run AI coding agents in a macOS, Linux or Windows virtual machine on your Mac.
+- [romacs-org/romacs](https://github.com/romacs-org/romacs) - A Lisp machine in Rust with native agent orchestration.
 - [herder-sh/herder](https://github.com/herder-sh/herder) - Run Claude Code, Codex, Cursor and OpenCode across all your accounts and machines. Rust daemon, TUI, Mac and iOS apps.
 - [tensorlakeai/tensorlake](https://github.com/tensorlakeai/tensorlake) - Tensorlake is a serverless runtime for sandboxes and deploying background agentic applications
 - [osmates/osmates](https://github.com/osmates/osmates) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
@@ -8348,6 +8349,7 @@
 ## mcp 
 
 - [baseguard/hangar](https://github.com/baseguard/hangar) - Run AI coding agents in a macOS, Linux or Windows virtual machine on your Mac.
+- [romacs-org/romacs](https://github.com/romacs-org/romacs) - A Lisp machine in Rust with native agent orchestration.
 - [osmates/osmates](https://github.com/osmates/osmates) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
@@ -8702,6 +8704,7 @@
 - [mtxr/vscode-sqltools](https://github.com/mtxr/vscode-sqltools) - Database management for VSCode
 - [pressly/goose](https://github.com/pressly/goose) - A database migration tool. Supports SQL migrations and Go functions.
 - [imdrasil/jennifer.cr](https://github.com/imdrasil/jennifer.cr) - Crystal ORM using ActiveRecord pattern with flexible query DSL
+- [amberframework/micrate](https://github.com/amberframework/micrate) - Database migration tool written in Crystal
 - [Crecto/crecto](https://github.com/Crecto/crecto) - Database wrapper and ORM for Crystal, inspired by Ecto
 - [golang-migrate/migrate](https://github.com/golang-migrate/migrate) - Database migrations. CLI and Golang library.
 - [prest/prest](https://github.com/prest/prest) - Instant REST and MCP APIs for PostgreSQL and MySQL, on existing or new databases. CRUD, custom SQL routes, auth and ACL without writing a backend. Low-code, ⚡ realtime, high-performance. Native MySQL 
@@ -9374,7 +9377,6 @@
 
 ## others 
 
-- [romacs-org/romacs](https://github.com/romacs-org/romacs) - 
 - [nyanjit/nyanvm](https://github.com/nyanjit/nyanvm) - A userland aarch64 virtual machine powered by gVisor Sentry guest kernel
 - [discobox-ai/discobox](https://github.com/discobox-ai/discobox) - Agent Compute: Harness Runtime
 - [actionbook/rust-skills](https://github.com/actionbook/rust-skills) - Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing
@@ -11743,7 +11745,7 @@
 - [balena-io/balena-sdk](https://github.com/balena-io/balena-sdk) - The SDK to make balena powered JavaScript applications
 - [balena-io/etcher](https://github.com/balena-io/etcher) - Flash OS images to SD cards & USB drives, safely and easily.
 - [balena-io/balena-cli](https://github.com/balena-io/balena-cli) - The official balena CLI tool.
-- [birdayz/kaf](https://github.com/birdayz/kaf) - Modern CLI for Apache Kafka, written in Go.
+- [birdayz/kaf](https://github.com/birdayz/kaf) - CLI and terminal UI for Apache Kafka and Redpanda. No JVM required.
 - [weaveworks/ui-components](https://github.com/weaveworks/ui-components) - A collection of UI components that are shared across Weaveworks projects
 - [go-redsync/redsync](https://github.com/go-redsync/redsync) - Distributed mutual exclusion lock using Redis for Go
 - [cdmbase/graphql-rabbitmq-subscriptions](https://github.com/cdmbase/graphql-rabbitmq-subscriptions) - A graphql subscriptions implementation using rabbimq and apollo's graphql-subscriptions
@@ -12694,6 +12696,7 @@
 - [CrunchyData/postgres-operator](https://github.com/CrunchyData/postgres-operator) - Production PostgreSQL for Kubernetes, from high availability Postgres clusters to full-scale database-as-a-service.
 - [pressly/goose](https://github.com/pressly/goose) - A database migration tool. Supports SQL migrations and Go functions.
 - [imdrasil/jennifer.cr](https://github.com/imdrasil/jennifer.cr) - Crystal ORM using ActiveRecord pattern with flexible query DSL
+- [amberframework/micrate](https://github.com/amberframework/micrate) - Database migration tool written in Crystal
 - [prest/prest](https://github.com/prest/prest) - Instant REST and MCP APIs for PostgreSQL and MySQL, on existing or new databases. CRUD, custom SQL routes, auth and ACL without writing a backend. Low-code, ⚡ realtime, high-performance. Native MySQL 
 - [steebchen/prisma-client-go](https://github.com/steebchen/prisma-client-go) - Prisma Client Go is an auto-generated and fully type-safe database client
 - [gobuffalo/fizz](https://github.com/gobuffalo/fizz) - A Common DSL for Migrating Databases
@@ -13841,6 +13844,7 @@
 ## rust 
 
 - [baseguard/hangar](https://github.com/baseguard/hangar) - Run AI coding agents in a macOS, Linux or Windows virtual machine on your Mac.
+- [romacs-org/romacs](https://github.com/romacs-org/romacs) - A Lisp machine in Rust with native agent orchestration.
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust) - Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.
 - [herder-sh/herder](https://github.com/herder-sh/herder) - Run Claude Code, Codex, Cursor and OpenCode across all your accounts and machines. Rust daemon, TUI, Mac and iOS apps.
 - [NJannasch/unkernel-rs](https://github.com/NJannasch/unkernel-rs) - Native Rust + Wasmtime host library and CLI for unkernel (Linux 7.x on WebAssembly) — zero Node, zero JSPI, zero KVM
@@ -15149,6 +15153,7 @@
 - [mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) - sqlite3 driver for go using database/sql
 - [mtxr/vscode-sqltools](https://github.com/mtxr/vscode-sqltools) - Database management for VSCode
 - [pressly/goose](https://github.com/pressly/goose) - A database migration tool. Supports SQL migrations and Go functions.
+- [amberframework/micrate](https://github.com/amberframework/micrate) - Database migration tool written in Crystal
 - [golang-migrate/migrate](https://github.com/golang-migrate/migrate) - Database migrations. CLI and Golang library.
 - [steebchen/prisma-client-go](https://github.com/steebchen/prisma-client-go) - Prisma Client Go is an auto-generated and fully type-safe database client
 - [gobuffalo/fizz](https://github.com/gobuffalo/fizz) - A Common DSL for Migrating Databases
