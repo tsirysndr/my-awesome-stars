@@ -717,7 +717,7 @@
 
 ## Elixir 
 
-- [harmont-dev/hyper](https://github.com/harmont-dev/hyper) - Distributed Firecracker VM Orchestrator written in Elixir
+- [hypervm-sh/hyper](https://github.com/hypervm-sh/hyper) - Distributed Firecracker VM Orchestrator written in Elixir
 - [ydlr/mix2nix](https://github.com/ydlr/mix2nix) - Generate a set of nix derivations from a mix.lock file.
 - [tsirysndr/atoll](https://github.com/tsirysndr/atoll) - AT Protocol Personal Data Server (PDS), built with Elixir
 - [ndreynolds/ratatouille](https://github.com/ndreynolds/ratatouille) - A TUI (terminal UI) kit for Elixir
@@ -5014,6 +5014,7 @@
 
 ## Rust 
 
+- [guilt/buse](https://github.com/guilt/buse) - Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI)
 - [tsirysndr/rbd](https://github.com/tsirysndr/rbd) - Remote block device over TCP or QUIC, served from raw images, S3/R2 buckets or PostgreSQL.
 - [jdx/jdix](https://github.com/jdx/jdix) - An MIT-licensed reimplementation of Nix in Rust — evaluator, store, and builder. No daemon, no /nix, no Nix required.
 - [manic-systems/rom](https://github.com/manic-systems/rom) - A flamboyant output monitor for the Nix build tool
@@ -5142,7 +5143,7 @@
 - [sanchxt/yoop](https://github.com/sanchxt/yoop) - A very fast P2P file sharing and clipboard sync for local networks. Works between any device and OS. No cloud or account required. Built with Rust.
 - [rex-rs/rex](https://github.com/rex-rs/rex) - Rex is a safe and usable kernel extension framework that allows loading and executing Rust kernel extension programs in the place of eBPF.
 - [hindsightai/pg0](https://github.com/hindsightai/pg0) - pg0 - Zero-config PostgreSQL with pgvector
-- [whispem/minikv](https://github.com/whispem/minikv) - Distributed, multi-tenant key-value and object store in Rust, with Raft consensus, WAL durability, and production-oriented operations.
+- [whispem/minikv](https://github.com/whispem/minikv) - Distributed key-value and object store in Rust, with Raft consensus, WAL durability, and production-oriented operations.
 - [alejandroqh/term39](https://github.com/alejandroqh/term39) - A modern, retro-styled terminal multiplexer built with Rust.
 - [tsirysndr/rockbox-deno](https://github.com/tsirysndr/rockbox-deno) - A modern runtime for JavaScript and TypeScript.
 - [actions-rust-lang/setup-rust-toolchain](https://github.com/actions-rust-lang/setup-rust-toolchain) - Setup a specific Rust toolchain with extra features like problem matchers
