@@ -318,6 +318,7 @@
 - [ui-design](#ui-design)
 - [unity](#unity)
 - [vagrant](#vagrant)
+- [vibe-coding](#vibe-coding)
 - [video](#video)
 - [vim](#vim)
 - [virtual-reality](#virtual-reality)
@@ -674,6 +675,7 @@
 
 ## android 
 
+- [mullvad/mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) - The Mullvad VPN client app for desktop and mobile
 - [mslxnu/native_abi](https://github.com/mslxnu/native_abi) - macOS Subsystem for Linux / Native ABI — Linux binaries running as ordinary macOS processes
 - [SimonSchubert/LinuxCommandLibrary](https://github.com/SimonSchubert/LinuxCommandLibrary) - 2M+ app downloads, 500k+ monthly website visitors, Linux basics, tips and formatted man pages
 - [obsidiansystems/obelisk](https://github.com/obsidiansystems/obelisk) - Functional reactive web and mobile applications, with batteries included.
@@ -3548,7 +3550,7 @@
 
 - [baseguard/hangar](https://github.com/baseguard/hangar) - Run AI coding agents in a macOS, Linux or Windows virtual machine on your Mac.
 - [fzakaria/tabc](https://github.com/fzakaria/tabc) - An OCI runtime that runs each container in a browser tab.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [adobe/S3Mock](https://github.com/adobe/S3Mock) - A mock implementation of the AWS S3 API startable as Docker image, TestContainer, JUnit Jupiter extension or TestNG listener
 - [rajnandan1/kener](https://github.com/rajnandan1/kener) - Stunning status pages, batteries included!
 - [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) - Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.
@@ -3853,6 +3855,7 @@
 
 ## electron 
 
+- [mullvad/mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) - The Mullvad VPN client app for desktop and mobile
 - [wimpysworld/sidra](https://github.com/wimpysworld/sidra) - An elegant Apple Music desktop client for Linux, macOS and Windows. No frippery, just quality 🍎
 - [victoralvesf/aonsoku](https://github.com/victoralvesf/aonsoku) - A modern desktop client for Navidrome/Subsonic servers built with React and Electron.
 - [bfritscher/typesense-dashboard](https://github.com/bfritscher/typesense-dashboard) - A Typesense Dashboard to manage and browse collections.
@@ -5839,6 +5842,7 @@
 - [apollographql/fullstack-tutorial](https://github.com/apollographql/fullstack-tutorial) - 🚀 The Apollo platform tutorial app
 - [ember-graphql/ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) - 🚀 An ember-cli addon for Apollo Client and GraphQL
 - [ethereum-oasis-op/baseline](https://github.com/ethereum-oasis-op/baseline) - The Baseline Protocol is an open source initiative that combines advances in cryptography, messaging, and distributed ledger technology to enable confidential and complex coordination between enterpri
+- [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation with support for AsyncAPI, GraphQL, gRPC & MCP
 - [prisma-labs/graphql-framework-experiment](https://github.com/prisma-labs/graphql-framework-experiment) - Code-First Type-Safe GraphQL Framework
 - [WalletConnect/create-eth-app](https://github.com/WalletConnect/create-eth-app) - Create Ethereum-powered apps with one command
 - [TanStack/query](https://github.com/TanStack/query) - 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.
@@ -6279,7 +6283,7 @@
 - [stoplightio/spectral](https://github.com/stoplightio/spectral) - A flexible JSON/YAML linter for creating automated style guides, with baked in support for OpenAPI (v3.1, v3.0, and v2.0), Arazzo v1.0, as well as AsyncAPI v2.x.
 - [MycroftAI/mycroft-core](https://github.com/MycroftAI/mycroft-core) - Mycroft Core, the Mycroft Artificial Intelligence platform.
 - [celo-org/celo-blockchain](https://github.com/celo-org/celo-blockchain) - Previous official repository for the golang Celo Blockchain, for current see op-geth
-- [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation
+- [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation with support for AsyncAPI, GraphQL, gRPC & MCP
 - [alexellis/arkade](https://github.com/alexellis/arkade) - Open Source Marketplace For Developer Tools
 - [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) - WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, sm
 - [gofiber/fiber](https://github.com/gofiber/fiber) - ⚡️ Express inspired web framework written in Go
@@ -6652,6 +6656,7 @@
 
 ## ios 
 
+- [mullvad/mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) - The Mullvad VPN client app for desktop and mobile
 - [herder-sh/herder](https://github.com/herder-sh/herder) - Run Claude Code, Codex, Cursor and OpenCode across all your accounts and machines. Rust daemon, TUI, Mac and iOS apps.
 - [CassetteLab/cassette](https://github.com/CassetteLab/cassette) - Cassette is another Swift-native iOS, iPadOS and macOS music client for Subsonic and OpenSubsonic servers. Based on Apple Music UI. Open-source, Free forever.
 - [emexlab/Nyxian](https://github.com/emexlab/Nyxian) - IDE to develop native code iOS apps and utilities on stock iOS it self just via a certificate and a custom micro kernel for those apps.
@@ -7472,7 +7477,7 @@
 
 ## kubernetes 
 
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [ClickHouse/ClickStack](https://github.com/ClickHouse/ClickStack) - Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.
 - [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) - Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.
 - [Barre/ZeroFS](https://github.com/Barre/ZeroFS) - ZeroFS: A log-structured filesystem for S3.  ZeroFS serves S3-compatible buckets as POSIX filesystems over NFS and 9P, or as raw block devices over NBD.
@@ -7837,7 +7842,7 @@
 
 - [tsirysndr/rbd](https://github.com/tsirysndr/rbd) - Remote block device over TCP or QUIC, served from raw images, S3/R2 buckets or PostgreSQL.
 - [Finn-Technologies/FinnOS](https://github.com/Finn-Technologies/FinnOS) - FinnOS — a desktop Linux OS with its own UEFI bootloader (finn-boot), Qt 6 Wayland compositor (finn-comp), C++20/QML FinnUI & FinnSDK, adaptive desktop shell, offline Recovery Mode, A/B OTA updates, 1
-- [x86sim/x86sim](https://github.com/x86sim/x86sim) - Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by translating it on the fly, with graphics on your GPU.
+- [x86sim/x86sim](https://github.com/x86sim/x86sim) - iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro on your Linux PC. Run Apple's simulators and real macOS and iOS; build, test and debug your apps, by hand or with an AI agent. GPU graphics, no 
 - [anshpay/simbox](https://github.com/anshpay/simbox) - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
 - [osmates/osmates](https://github.com/osmates/osmates) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
 - [omakasui/omabuntu](https://github.com/omakasui/omabuntu) - Opinionated Ubuntu setup for developers
@@ -7846,7 +7851,7 @@
 - [gregbell/unlab](https://github.com/gregbell/unlab) - A Linux network lab that runs entirely in a browser tab
 - [tsirysndr/unkernel](https://github.com/tsirysndr/unkernel) - An experimental port of NetBSD, FreeBSD, OpenBSD, Zircon and XNU to unkernel
 - [tsirysndr/unkernel-assets](https://github.com/tsirysndr/unkernel-assets) - Nightly wasm64 builds of the unkernel kernels (Linux with ZFS, NetBSD, FreeBSD, OpenBSD), each boot-tested in Node 24 before release
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [LekKit/RVVM](https://github.com/LekKit/RVVM) - The RISC-V Virtual Machine
 - [tsirysndr/cVisor](https://github.com/tsirysndr/cVisor) - Embedded bash sandbox for agents, inspired by gVisor
 - [origon/hylyx](https://github.com/origon/hylyx) - Linux — Built for Apple Silicon.
@@ -8179,7 +8184,7 @@
 - [kido-sh/kido](https://github.com/kido-sh/kido) - Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux
 - [kido-sh/kido-wasm](https://github.com/kido-sh/kido-wasm) - Clean-room Apache-2.0 Rust AArch64 VMM and WebGPU Metal runtime booting unmodified arm64 Darwin (XNU) in your browser
 - [fzakaria/tabc](https://github.com/fzakaria/tabc) - An OCI runtime that runs each container in a browser tab.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [tsirysndr/macports-rs](https://github.com/tsirysndr/macports-rs) - A fast, standalone Rust reimplementation of MacPorts port CLI, with parallel downloads, platform-aware indexes
 - [macports/macports-base](https://github.com/macports/macports-base) - The MacPorts command-line client
 - [macports/macports-ports](https://github.com/macports/macports-ports) - The MacPorts ports tree
@@ -8406,6 +8411,7 @@
 - [yomorun/yomo](https://github.com/yomorun/yomo) - 🦖 Serverless AI Agent Framework with Geo-distributed Edge AI Infra.
 - [ory/hydra](https://github.com/ory/hydra) - Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on 
 - [prest/prest](https://github.com/prest/prest) - Instant REST and MCP APIs for PostgreSQL and MySQL, on existing or new databases. CRUD, custom SQL routes, auth and ACL without writing a backend. Low-code, ⚡ realtime, high-performance. Native MySQL 
+- [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation with support for AsyncAPI, GraphQL, gRPC & MCP
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [mindsdb/mindshub](https://github.com/mindsdb/mindshub) - The unified workspace where open-source models get things done for you.
 - [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) - Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP (Model Context Protocol)
@@ -8990,6 +8996,7 @@
 
 ## nodejs 
 
+- [mullvad/mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) - The Mullvad VPN client app for desktop and mobile
 - [rajnandan1/kener](https://github.com/rajnandan1/kener) - Stunning status pages, batteries included!
 - [chrysb/alphaclaw](https://github.com/chrysb/alphaclaw) - The ultimate setup harness for OpenClaw. Deploy in minutes. Stay running for months. No CLI required.
 - [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 local-first microVM runtime
@@ -9407,7 +9414,6 @@
 - [nyanjit/nyanvm](https://github.com/nyanjit/nyanvm) - A userland aarch64 virtual machine powered by gVisor Sentry guest kernel
 - [discobox-ai/discobox](https://github.com/discobox-ai/discobox) - Agent Compute: Harness Runtime
 - [actionbook/rust-skills](https://github.com/actionbook/rust-skills) - Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing
-- [conao3/cargo-unkernel](https://github.com/conao3/cargo-unkernel) - Cargo runner to execute aarch64 Linux binaries and tests inside a real Linux 7.x kernel via unkernel-rs (no Docker, no VM, no KVM)
 - [cloudflare/cf](https://github.com/cloudflare/cf) - The agentic CLI for the entire Cloudflare API
 - [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents
 - [taeold/unoci](https://github.com/taeold/unoci) - Container image CDN for unkernel — boot linux/arm64 OCI images directly from a URL
@@ -11517,7 +11523,6 @@
 - [goji/goji](https://github.com/goji/goji) - Goji is a minimalistic and flexible HTTP request multiplexer for Go (golang)
 - [project-flogo/core](https://github.com/project-flogo/core) - Flogo Core is the core flogo library used create and extend Flogo applications.
 - [project-flogo/stream](https://github.com/project-flogo/stream) - Elegant stream processing pipeline written entirely in Golang
-- [bnb-chain/go-sdk](https://github.com/bnb-chain/go-sdk) - 
 - [etherzero-org/go-etherzero](https://github.com/etherzero-org/go-etherzero) - EtherZero
 - [go-openapi/swag](https://github.com/go-openapi/swag) - goodie bag in use in the go-openapi projects
 - [KILTprotocol/sdk-js](https://github.com/KILTprotocol/sdk-js) - KILT SDK for JS | Docs: https://docs.kilt.io | Website: https://kilt.io
@@ -12911,7 +12916,7 @@
 - [polarsource/polar](https://github.com/polarsource/polar) - Polar — A billing platform for the intelligence era
 - [oxsecurity/megalinter](https://github.com/oxsecurity/megalinter) - 🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and security issues in your repository sources with a GitHub Action, other CI tools or loca
 - [mkdocs/mkdocs](https://github.com/mkdocs/mkdocs) - Project documentation with Markdown.
-- [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) - A coding agent for open models like Kimi K3.1 and GLM 5.3
+- [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) - Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.
 - [astral-sh/uv](https://github.com/astral-sh/uv) - An extremely fast Python package and project manager, written in Rust.
 - [astral-sh/rye](https://github.com/astral-sh/rye) - a Hassle-Free Python Experience
 - [wasmerio/python-flask-example](https://github.com/wasmerio/python-flask-example) - Sample Python Flask server for Wasmer Edge
@@ -13693,7 +13698,7 @@
 - [benawad/fullstack-graphql-airbnb-clone](https://github.com/benawad/fullstack-graphql-airbnb-clone) - A Fullstack GraphQL Airbnb Clone with React and React Native
 - [ugglr/react-native-storybook-boilerplate](https://github.com/ugglr/react-native-storybook-boilerplate) - Compelling boilerplate setup for starting development of a React Native UI library. React-Native+React-Native-Web+Storybook=❤️
 - [ethereum-oasis-op/baseline](https://github.com/ethereum-oasis-op/baseline) - The Baseline Protocol is an open source initiative that combines advances in cryptography, messaging, and distributed ledger technology to enable confidential and complex coordination between enterpri
-- [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation
+- [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation with support for AsyncAPI, GraphQL, gRPC & MCP
 - [TanStack/table](https://github.com/TanStack/table) - 🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table
 - [devias-io/material-kit-react](https://github.com/devias-io/material-kit-react) - React Dashboard made with Material UI’s components. Our pro template contains features like TypeScript version, authentication system with Firebase and Auth0 plus many other
 - [CharlesStover/reactn](https://github.com/CharlesStover/reactn) - React, but with built-in global state management.
@@ -13864,6 +13869,7 @@
 
 ## rust 
 
+- [mullvad/mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) - The Mullvad VPN client app for desktop and mobile
 - [guilt/buse](https://github.com/guilt/buse) - Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI)
 - [tsirysndr/rbd](https://github.com/tsirysndr/rbd) - Remote block device over TCP or QUIC, served from raw images, S3/R2 buckets or PostgreSQL.
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
@@ -13871,6 +13877,7 @@
 - [baseguard/hangar](https://github.com/baseguard/hangar) - Run AI coding agents in a macOS, Linux or Windows virtual machine on your Mac.
 - [romacs-org/romacs](https://github.com/romacs-org/romacs) - The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like.
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust) - Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.
+- [conao3/cargo-unkernel](https://github.com/conao3/cargo-unkernel) - Cargo runner to execute aarch64 Linux binaries and tests inside a real Linux 7.x kernel via unkernel-rs (no Docker, no VM, no KVM)
 - [herder-sh/herder](https://github.com/herder-sh/herder) - Run Claude Code, Codex, Cursor and OpenCode across all your accounts and machines. Rust daemon, TUI, Mac and iOS apps.
 - [NJannasch/unkernel-rs](https://github.com/NJannasch/unkernel-rs) - Embeddable Linux micro-VM sandbox for AI agents, Python & Rust — zero Docker, zero KVM, zero root (Wasmtime + unkernel)
 - [kido-sh/kido-wasm](https://github.com/kido-sh/kido-wasm) - Clean-room Apache-2.0 Rust AArch64 VMM and WebGPU Metal runtime booting unmodified arm64 Darwin (XNU) in your browser
@@ -14056,7 +14063,7 @@
 - [superfly/corrosion](https://github.com/superfly/corrosion) - Gossip-based service discovery (and more) for large distributed systems.
 - [denoland/rusty_v8](https://github.com/denoland/rusty_v8) - Rust bindings for the V8 JavaScript engine
 - [ParthJadhav/Tmuxer](https://github.com/ParthJadhav/Tmuxer) - A Spotlight-like tool for searching and launching Tmux sessions in your preferred terminal.
-- [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) - A coding agent for open models like Kimi K3.1 and GLM 5.3
+- [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) - Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.
 - [psastras/sarif-rs](https://github.com/psastras/sarif-rs) - A group of Rust projects for interacting with the SARIF format
 - [tellerops/teller](https://github.com/tellerops/teller) - Cloud native secrets management for developers - never leave your command line for secrets.
 - [eza-community/eza](https://github.com/eza-community/eza) - A modern alternative to ls
@@ -15580,6 +15587,7 @@
 
 ## testing 
 
+- [conao3/cargo-unkernel](https://github.com/conao3/cargo-unkernel) - Cargo runner to execute aarch64 Linux binaries and tests inside a real Linux 7.x kernel via unkernel-rs (no Docker, no VM, no KVM)
 - [adobe/S3Mock](https://github.com/adobe/S3Mock) - A mock implementation of the AWS S3 API startable as Docker image, TestContainer, JUnit Jupiter extension or TestNG listener
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) - Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line 
 - [antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill) - Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns
@@ -16173,6 +16181,13 @@
 - [vagrant-libvirt/vagrant-libvirt](https://github.com/vagrant-libvirt/vagrant-libvirt) - Vagrant provider for libvirt.
 - [hashicorp/vagrant](https://github.com/hashicorp/vagrant) - Vagrant is a tool for building and distributing development environments.
 
+## vibe-coding 
+
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone
+- [cloudflare/vibesdk](https://github.com/cloudflare/vibesdk) - An open-source vibe coding platform that helps you build your own vibe-coding platform, built entirely on Cloudflare stack
+- [bliporg/blip](https://github.com/bliporg/blip) - Blip is a cross-platform fully scriptable game engine and distribution platform.
+- [windmill-labs/windmill](https://github.com/windmill-labs/windmill) - Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control wh
+
 ## video 
 
 - [YeautyYE/ez-ffmpeg](https://github.com/YeautyYE/ez-ffmpeg) - A safe and ergonomic Rust interface for FFmpeg integration, designed for ease of use.
@@ -16287,6 +16302,8 @@
 
 ## vpn 
 
+- [mullvad/gotatun](https://github.com/mullvad/gotatun) - Userspace WireGuard® Implementation in Rust
+- [mullvad/mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) - The Mullvad VPN client app for desktop and mobile
 - [mudler/edgevpn](https://github.com/mudler/edgevpn) - :sailboat: The immutable, decentralized, statically built p2p VPN without any central server and automatic discovery! Create decentralized introspectable tunnels over p2p with shared tokens
 - [tailscale/tailscale](https://github.com/tailscale/tailscale) - The easiest, most secure way to use WireGuard and 2FA.
 - [pritunl/pritunl](https://github.com/pritunl/pritunl) - Enterprise VPN server
@@ -16585,7 +16602,7 @@
 ## windows 
 
 - [osmates/osmates](https://github.com/osmates/osmates) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [kunkka19xx/look](https://github.com/kunkka19xx/look) - An open-source, cross OS, community-driven launcher. A lightweight alternative to Spotlight and Raycast. Made with ❤️ from Viet Nam 🇻🇳
 - [Psysonic/psysonic](https://github.com/Psysonic/psysonic) - Native desktop music player for Navidrome and other Subsonic servers: a fast local library, smart playlists, lyrics, scrobbling, themes and Orbit for listening together with friends. No telemetry, 16 
 - [wiremann/wiremann](https://github.com/wiremann/wiremann) - A fast, no-nonsense music player built in Rust. Just pure, native speed.
